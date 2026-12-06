@@ -11,7 +11,7 @@ in `docs/DECISIONS.md` or Current state, then commit your own files and push
 
 - **Tools on this Windows 10 host:** the PowerShell tool is Windows PowerShell 5.1 (no `&&`);
   the Bash tool is Git Bash (use it for `reference/tests/run-all.sh` and POSIX scripts).
-  Quote the repo path: it has spaces and Bengali characters.
+  Quote the repo path: it has spaces.
 - **Git:** push `main` to `origin`; pushes authenticate through Git Credential Manager.
   Auto mode blocks listing stored credentials, so don't try; just push and handle any auth
   error. `gh` is not logged in: read CI from the public API (CONTEXT.md → Commands).

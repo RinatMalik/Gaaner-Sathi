@@ -11,7 +11,7 @@ authoritative; this file only adds notes for Codex and other LLMs.
 ## Notes for Codex and other LLMs
 
 - **Windows 10 host:** run `reference/tests/run-all.sh` with bash (Git Bash or WSL), not cmd
-  or PowerShell. Quote the repo path: it has spaces and Bengali characters.
+  or PowerShell. Quote the repo path: it has spaces.
 - **Git:** `main` only; commit, then push to `origin`. Only one agent works on the repo at a
   time.
 - **Seeing the app:** `npm run dev`, then check at 360 px wide in both colour schemes.

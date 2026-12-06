@@ -4,7 +4,7 @@
 > for, how we work, where things stand and the newest handovers. Kept short, so that reading
 > it costs little: the decisions, what waits for Rinat and the history are in their own files.
 >
-> **Last updated:** 2026-11-16 (GMT) by Claude (Fable 5.2)
+> **Last updated:** 2026-12-06 (GMT) by Claude (Opus 5.5)
 
 ## How to use this file
 
@@ -344,10 +344,12 @@ decision.
 - **Windows 10.** System git has `core.autocrlf=true` and `.gitattributes` normalises to LF,
   so "LF will be replaced by CRLF" warnings are noise; `.sh` files stay LF. OneDrive sync is
   paused while working (ignore it).
-- **The repo path** has spaces and Bengali characters and stays that way: quote it, and
-  percent-encode it in `file://` URLs. Every tool used so far copes (git, Node, npm,
-  TypeScript, Vite, Vitest, Git Bash, PowerShell, CI). The exception, for the native app:
-  the Android Gradle plugin refuses non-ASCII paths (ROADMAP.md → Phase 4).
+- **The repo path** is `C:\Users\Local User\OneDrive\04. Projects\2026.10.09 - Torongini Web App`
+  (Rinat moved and renamed the folder on 2026-12-06; until then
+  `03. Businesses and Projects\Project - 2026.10 Gaaner Sathi (গানের সাথী)`). It has spaces:
+  quote it, and percent-encode it in `file://` URLs. It has only ASCII letters now, so the
+  Android Gradle plugin's path check (ROADMAP.md → Phase 4) passes. Moving the folder breaks
+  Claude's chats until they are pointed at the new path (Work log 2026-12-06).
 - **Node 24.20.0, npm 9.8.1** (an old global copy in `%APPDATA%\npm` shadows Node 24's own;
   it works; `npm install -g npm@latest` updates it). The repo root is an ES module package;
   `reference/tests/package.json` keeps the prototype's suites CommonJS. `run-all.sh` writes
@@ -413,7 +415,7 @@ The notes on each, as they stood on 2026-11-15, are in git: `git show a084ae8:do
 1. Lower octave when the editor writes notation: `.` before the note, or হসন্ত after it?
 2. Conjuncts from phonetic keyboards such as Avro: is `ম্প` lower Ma + Pa, or plain Ma + Pa?
 3. The permanent web address: the move to torongini.com (bought 2026-11-13), then renaming the
-   repository and the folder. Waiting for Rinat's go-ahead.
+   repository (the folder was renamed by Rinat on 2026-12-06). Waiting for Rinat's go-ahead.
 4. Free, paid or donations?
 5. Two taal forms: Khemta and Dhamar as built.
 6. The microphone setup: the Scarlett's gain, the microphone's model and its distance.
@@ -434,6 +436,24 @@ Template:
     - **Decisions made:** rows added to `docs/DECISIONS.md`.
     - **Risks or disagreements:** what is unchecked or uncertain.
     - **Next handoff:** the next step, and who takes it.
+
+### 2026-12-06 GMT — Claude (Opus 5.5) — the folder's new name: Claude's chats pointed at it
+
+- **Goal:** Rinat moved and renamed this folder, and renamed its `~/.claude/projects` folder to
+  match: "rename/re-connect everything so its like i never changed the project folder name".
+- **Found:** the chats' transcripts and `memory/` were already under the new key. What broke is
+  the Claude app's own record of each chat (`%LOCALAPPDATA%\Claude-Data\…\claude-code-sessions`),
+  still naming the old folder, so 14 chats failed to open ("cwd_not_found"); also the sidebar's
+  order, trusted folders and preview server in `claude_desktop_config.json`, and a Cowork grant.
+- **Changed:** in the repository, these docs only. Outside it,
+  `~/.claude/fix-folder-move/fix-torongini.mjs` points all of that at the new folder (run with
+  the app quit; backups beside it) and moves the old `~/.claude/projects` folder into the backup.
+- **Tests / verification:** `--dry-run` on the real files: 16 chat records, the settings and the
+  Cowork grant. A full run on copies: a key-by-key comparison shows only the intended fields
+  changed, the other 68 records untouched; a second run changes nothing.
+- **Risks:** not yet run on the real files. The chats' past turns still name the old paths (each
+  moved chat gets a one-time note). Promethean and five more projects moved that day: same fault.
+- **Next handoff:** Rinat quits Claude, runs the script, starts Claude again.
 
 ### 2026-11-17 GMT — Claude (Opus 5.5) — PUB-02 the film's second cut
 
@@ -468,37 +488,3 @@ Template:
   the last card names torongini.com before the app is there; Anthropic's film was seen as 41
   stills, unheard.
 - **Next handoff:** Rinat watches and listens; then PUB-02 (ROADMAP.md → Phase 3 → The tasks).
-
-### 2026-11-16 GMT — Claude (Opus 5.5) — FIX-03 the rest of the review; WAITING.md and the 45 KB rule gone
-
-- **Goal:** Rinat: WAITING.md "pointless", everything "tried and fine"; the 45 KB rule "rigid
-  and frankly quite dumb … remove it"; the review's findings 6–8 and the rest "see if you can do
-  them all now. if not then just add them to roadmap".
-- **Changed:** commits by idea (`git log`): restore checks its writes; local dates, `pagehide`,
-  prefs merged per key, the database reopened; one file of takes (`zip.ts`, `takefile.ts`);
-  fonts in `src/app/fonts/`; the tagline's `--brass-text`; `tests/app/load.mjs` in CI; docs.
-- **Tests / verification:** `npm run typecheck` clean; `npm test` 643 passed (58 files); `npm run
-  build`; `npm run test:app` passed (15 requests, all to the app, 10 typeface files), and failed
-  as it should on a planted throw and request; `npm run test:reference` all green. Dev server,
-  360 px, both themes: no request off the page's address; tagline #8a6514 by day, #d3a843 by
-  night; two takes downloaded (Voice page, then All my takes), deleted, imported back sample for
-  sample; a backup under `torongini-backup` restored "Restored 1 song; the rest were here
-  already." The test data removed again.
-- **Decisions made:** eight rows. **Next handoff:** none waiting; Rinat asks for the next change.
-
-### 2026-11-16 GMT — Claude (Fable 5.2, finished by Opus 5.5) — DOC-01 this file made short; the reading and handover rules; the roadmap
-
-- **Goal:** Rinat (2026-11-15): the unused parts of this file in other files, the last three
-  work log entries kept; read once per fresh session, a recorded handover on a change, a direct
-  answer to a by-the-way question; less overhead; the roadmap's song as a link out, six ideas in.
-- **Changed:** one docs commit. This file from 275 KB to 40 KB, moved word for word: decisions
-  to `docs/DECISIONS.md`, what waits for Rinat to `docs/WAITING.md` (both new), the 75 Active
-  work rows and the milestone round by round to HISTORY.md. CLAUDE.md, AGENTS.md, README and the
-  pointers in ROADMAP, DATA, NOTATION and `tests/differential/prototype.ts` brought into line.
-- **Tests / verification:** a script compared each line of the old file with the new files:
-  every line is there word for word except the 40 rewritten on purpose (the old rules, the
-  tables' notes, the next action cut into a bullet a round, no word lost). `npm run typecheck`
-  clean; `npm test` 620 passed (56 files).
-- **Risks:** four rules are Claude's own, for Rinat to strike out: the 45 KB budget, this
-  15-line limit, no Active work row for work done in one prompt, no commit only for green CI.
-- **Next handoff:** Rinat reads How to use this file and says if a rule is wrong.

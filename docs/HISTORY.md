@@ -268,6 +268,40 @@ too), and the review of the takes of 25–27 October.
 
 ## Work log, older entries
 
+### 2026-11-16 GMT — Claude (Opus 5.5) — FIX-03 the rest of the review; WAITING.md and the 45 KB rule gone
+
+- **Goal:** Rinat: WAITING.md "pointless", everything "tried and fine"; the 45 KB rule "rigid
+  and frankly quite dumb … remove it"; the review's findings 6–8 and the rest "see if you can do
+  them all now. if not then just add them to roadmap".
+- **Changed:** commits by idea (`git log`): restore checks its writes; local dates, `pagehide`,
+  prefs merged per key, the database reopened; one file of takes (`zip.ts`, `takefile.ts`);
+  fonts in `src/app/fonts/`; the tagline's `--brass-text`; `tests/app/load.mjs` in CI; docs.
+- **Tests / verification:** `npm run typecheck` clean; `npm test` 643 passed (58 files); `npm run
+  build`; `npm run test:app` passed (15 requests, all to the app, 10 typeface files), and failed
+  as it should on a planted throw and request; `npm run test:reference` all green. Dev server,
+  360 px, both themes: no request off the page's address; tagline #8a6514 by day, #d3a843 by
+  night; two takes downloaded (Voice page, then All my takes), deleted, imported back sample for
+  sample; a backup under `torongini-backup` restored "Restored 1 song; the rest were here
+  already." The test data removed again.
+- **Decisions made:** eight rows. **Next handoff:** none waiting; Rinat asks for the next change.
+
+### 2026-11-16 GMT — Claude (Fable 5.2, finished by Opus 5.5) — DOC-01 this file made short; the reading and handover rules; the roadmap
+
+- **Goal:** Rinat (2026-11-15): the unused parts of this file in other files, the last three
+  work log entries kept; read once per fresh session, a recorded handover on a change, a direct
+  answer to a by-the-way question; less overhead; the roadmap's song as a link out, six ideas in.
+- **Changed:** one docs commit. This file from 275 KB to 40 KB, moved word for word: decisions
+  to `docs/DECISIONS.md`, what waits for Rinat to `docs/WAITING.md` (both new), the 75 Active
+  work rows and the milestone round by round to HISTORY.md. CLAUDE.md, AGENTS.md, README and the
+  pointers in ROADMAP, DATA, NOTATION and `tests/differential/prototype.ts` brought into line.
+- **Tests / verification:** a script compared each line of the old file with the new files:
+  every line is there word for word except the 40 rewritten on purpose (the old rules, the
+  tables' notes, the next action cut into a bullet a round, no word lost). `npm run typecheck`
+  clean; `npm test` 620 passed (56 files).
+- **Risks:** four rules are Claude's own, for Rinat to strike out: the 45 KB budget, this
+  15-line limit, no Active work row for work done in one prompt, no commit only for green CI.
+- **Next handoff:** Rinat reads How to use this file and says if a rule is wrong.
+
 ### 2026-11-15 GMT — Claude (Fable 5.2) — FIX-02 the review's findings 4 and 5: a held-up page, the browser asked to keep the data, the last backup said
 
 - **Goal:** Rinat: "Fix 4 and 5" (the review's: a burst of notes after a freeze; nothing asks the
