@@ -446,9 +446,8 @@ Template:
   still naming the old folder, so 14 chats failed to open ("cwd_not_found"); also the sidebar's
   order, trusted folders and preview server in `claude_desktop_config.json`, and a Cowork grant.
 - **Changed:** in the repository, these docs only. Outside it, at Rinat's "Yes, add them",
-  `~/.claude/fix-folder-move/fix-moved-projects.mjs` points all of that at the new folders for
-  this project and the six others moved that day (73 chats; run with the app quit; backups
-  beside it), and moves the left-over old `~/.claude/projects` folder into the backup.
+  `~/.claude/fix-folder-move/fix-moved-projects.mjs` re-points this project and the six others
+  moved that day (73 chats), run with the app quit; backups, and the old chat store, go beside it.
 - **Tests / verification:** `--dry-run` on the real files: 73 chats moved, 3 tidied, 78 files.
   A full run on copies: a key-by-key comparison shows only the intended fields changed, every
   file otherwise byte for byte, no old path left; a second run changes nothing.
