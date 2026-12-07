@@ -455,8 +455,8 @@ Template:
   browser pane: no console error, no failed request, both typefaces. 119 paths named in the
   docs: the missing ones are retired or future files. CI's deploy failed once (`47693506368`).
 - **Decided:** the old address stays broken (Rinat: never shared); songs are safe (same origin).
-- **Next handoff:** Rinat quits Claude and runs `~/.claude/fix-folder-move/fix-leftover-paths.mjs`
-  (8 values in those settings; dry run and a run on copies: only those values changed).
+- **After:** Rinat ran the fix: the ELVTR grant and Promethean cards now right; the app wrote back
+  the two saved environments (change them in the app). Script and backups deleted. Nothing next.
 
 ### 2026-12-06 GMT — Claude (Opus 5.5) — the folder's new name: Claude's chats pointed at it
 
