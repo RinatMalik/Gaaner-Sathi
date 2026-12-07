@@ -418,7 +418,7 @@ The notes on each, as they stood on 2026-11-15, are in git: `git show a084ae8:do
 3. The permanent web address: the move to torongini.com (bought 2026-11-13). Waiting for
    Rinat's go-ahead. The folder (2026-12-06) and the repository (by 2026-12-07) are renamed;
    the old address, `rinatmalik.github.io/Gaaner-Sathi/`, answers 404 (GitHub does not forward
-   a renamed repository's site); a forward there needs a repository of that name, Rinat's call.
+   a renamed repository's site) and stays so: it was never shared (Rinat, 2026-12-07).
 4. Free, paid or donations?
 5. Two taal forms: Khemta and Dhamar as built.
 6. The microphone setup: the Scarlett's gain, the microphone's model and its distance.
@@ -446,15 +446,17 @@ Template:
   are intact, no broken link". **Found:** it is `RinatMalik/Torongini`, the app at `/Torongini/`;
   `/Gaaner-Sathi/` answers 404. All 80 of Claude's chats in the nine moved folders open on a
   folder that exists, transcript found (17 here). Old paths left, other projects only: two
-  session presets, a trusted folder, the filesystem extension's folder, four Promethean tasks.
+  saved environments, an ELVTR folder grant, four Promethean task cards (and the filesystem
+  extension's folder, which is off and whose folder is gone).
 - **Changed:** `origin` set to the new name (fetch works). Docs: README, ROADMAP, CONTEXT,
-  DECISIONS (a row), a comment in `vite.config.ts`.
+  DECISIONS (two rows), a comment in `vite.config.ts`.
 - **Tests / verification:** `npm run typecheck` clean; `npm test` 643 passed (58 files); build;
   `npm run test:app` no error; `run-all.sh` 31/11/10/12/5 passed, 12 valid. The live app in the
   browser pane: no console error, no failed request, both typefaces. 119 paths named in the
   docs: the missing ones are retired or future files. CI's deploy failed once (`47693506368`).
-- **Risks:** bookmarks and home-screen icons at the old address break; songs are safe (same
-  origin, `rinatmalik.github.io`). **Next handoff:** Rinat: a forward at the old address or not.
+- **Decided:** the old address stays broken (Rinat: never shared); songs are safe (same origin).
+- **Next handoff:** Rinat quits Claude and runs `~/.claude/fix-folder-move/fix-leftover-paths.mjs`
+  (8 values in those settings; dry run and a run on copies: only those values changed).
 
 ### 2026-12-06 GMT — Claude (Opus 5.5) — the folder's new name: Claude's chats pointed at it
 
