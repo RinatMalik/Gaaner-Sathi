@@ -25,7 +25,7 @@ Before the native app the web app goes public (Rinat, 2026-11-16).
 The prototype's core, rhythm tables, tanpura, audio engine and interface ported to
 TypeScript, proven against the prototype by its own test suites (one-for-one) and by
 comparison tests (call for call); one layout change Rinat kept (the Sound settings fold away
-behind a bar that says what is on). Live at https://rinatmalik.github.io/Gaaner-Sathi/,
+behind a bar that says what is on). Live at https://rinatmalik.github.io/Torongini/ (`/Gaaner-Sathi/` until 2026-12-07),
 deployed from `main` on every push. `reference/` stays, unpublished: the comparison tests
 use the prototype's own code as their oracle. The parity checklist is in git history
 (`docs/PARITY.md`, removed 2026-10-11).

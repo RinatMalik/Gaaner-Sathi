@@ -4,7 +4,7 @@
 > for, how we work, where things stand and the newest handovers. Kept short, so that reading
 > it costs little: the decisions, what waits for Rinat and the history are in their own files.
 >
-> **Last updated:** 2026-12-06 (GMT) by Claude (Opus 5.5)
+> **Last updated:** 2026-12-07 (GMT) by Claude (Opus 5.5)
 
 ## How to use this file
 
@@ -97,9 +97,10 @@ wins, except a later explicit decision by Rinat, which always wins.
 - **Next single action:** Rinat watches the second cut with the sound on and says what stays and
   what changes (ROADMAP.md → Phase 3 → The film: what to know before showing it; then PUB-02b),
   and answers what PUB-04 and PUB-05 wait for (licence, contact, the move to torongini.com).
-- **Last known-good commit:** `89506af` (CI run `43974418941` green: the film's first cut and Phase 3 opened, on top of the review's fixes, FIX-01 to FIX-03, and the test that loads the built app in a browser).
-- **Run it:** https://rinatmalik.github.io/Gaaner-Sathi/ (opens on a phone too; `/new/`
-  forwards there). Locally: `npm install`, `npm run dev`, `npm test` (Conventions → Commands).
+- **Last known-good commit:** `9db0d9e` (CI run `47695240493` green, deployed: the film's second cut and the folder's new name, on top of the review's fixes, FIX-01 to FIX-03, and the test that loads the built app in a browser).
+- **Run it:** https://rinatmalik.github.io/Torongini/ (opens on a phone too; `/new/`
+  forwards there). The old address, `/Gaaner-Sathi/`, answers 404 since Rinat renamed the
+  repository (Open question 3). Locally: `npm install`, `npm run dev`, `npm test` (Conventions → Commands).
 - **Blockers:** none. **Uncommitted work:** none.
 
 ## Product direction
@@ -166,7 +167,7 @@ track, tell the voice what to match.
 - **Local-first.** No accounts, cloud services, telemetry or running costs without a clear
   benefit Rinat has agreed to.
 - **One click away.** The live app is always the current `main`
-  (https://rinatmalik.github.io/Gaaner-Sathi/).
+  (https://rinatmalik.github.io/Torongini/).
 
 ### Working with Rinat
 
@@ -203,7 +204,7 @@ track, tell the voice what to match.
 ### Collaboration and git
 
 - **One branch, one agent at a time** (Rinat, 2026-10-09): all work goes to `main` and is
-  pushed to `origin` (https://github.com/RinatMalik/Gaaner-Sathi). No other branches; no two
+  pushed to `origin` (https://github.com/RinatMalik/Torongini). No other branches; no two
   agents in the tree at once.
 - **Orient first,** in a fresh session: `git status --short`, Current state, the newest Work
   log entry. On a follow-up prompt, `git status --short` is enough.
@@ -336,7 +337,7 @@ decision.
 - `npm run test:reference` (or `bash reference/tests/run-all.sh`): the prototype's own suites.
   Green means parser 31, checker 11, join-split 10, rhythm 12, tanpura 5 passed and 12
   exercises valid.
-- CI results: the public API, `https://api.github.com/repos/RinatMalik/Gaaner-Sathi/actions/runs`
+- CI results: the public API, `https://api.github.com/repos/RinatMalik/Torongini/actions/runs`
   (`gh` is installed but not logged in; pushes go through Git Credential Manager).
 
 ### Environment gotchas
@@ -414,8 +415,10 @@ The notes on each, as they stood on 2026-11-15, are in git: `git show a084ae8:do
 
 1. Lower octave when the editor writes notation: `.` before the note, or হসন্ত after it?
 2. Conjuncts from phonetic keyboards such as Avro: is `ম্প` lower Ma + Pa, or plain Ma + Pa?
-3. The permanent web address: the move to torongini.com (bought 2026-11-13), then renaming the
-   repository (the folder was renamed by Rinat on 2026-12-06). Waiting for Rinat's go-ahead.
+3. The permanent web address: the move to torongini.com (bought 2026-11-13). Waiting for
+   Rinat's go-ahead. The folder (2026-12-06) and the repository (by 2026-12-07) are renamed;
+   the old address, `rinatmalik.github.io/Gaaner-Sathi/`, answers 404 (GitHub does not forward
+   a renamed repository's site); a forward there needs a repository of that name, Rinat's call.
 4. Free, paid or donations?
 5. Two taal forms: Khemta and Dhamar as built.
 6. The microphone setup: the Scarlett's gain, the microphone's model and its distance.
@@ -436,6 +439,22 @@ Template:
     - **Decisions made:** rows added to `docs/DECISIONS.md`.
     - **Risks or disagreements:** what is unchecked or uncertain.
     - **Next handoff:** the next step, and who takes it.
+
+### 2026-12-07 GMT — Claude (Opus 5.5) — the repository's new name; the folder move checked
+
+- **Goal:** Rinat renamed the repository: "check everything again … past chats, all references
+  are intact, no broken link". **Found:** it is `RinatMalik/Torongini`, the app at `/Torongini/`;
+  `/Gaaner-Sathi/` answers 404. All 80 of Claude's chats in the nine moved folders open on a
+  folder that exists, transcript found (17 here). Old paths left, other projects only: two
+  session presets, a trusted folder, the filesystem extension's folder, four Promethean tasks.
+- **Changed:** `origin` set to the new name (fetch works). Docs: README, ROADMAP, CONTEXT,
+  DECISIONS (a row), a comment in `vite.config.ts`.
+- **Tests / verification:** `npm run typecheck` clean; `npm test` 643 passed (58 files); build;
+  `npm run test:app` no error; `run-all.sh` 31/11/10/12/5 passed, 12 valid. The live app in the
+  browser pane: no console error, no failed request, both typefaces. 119 paths named in the
+  docs: the missing ones are retired or future files. CI's deploy failed once (`47693506368`).
+- **Risks:** bookmarks and home-screen icons at the old address break; songs are safe (same
+  origin, `rinatmalik.github.io`). **Next handoff:** Rinat: a forward at the old address or not.
 
 ### 2026-12-06 GMT — Claude (Opus 5.5) — the folder's new name: Claude's chats pointed at it
 

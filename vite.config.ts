@@ -18,7 +18,7 @@ function logo(): Plugin {
 }
 
 // Relative asset paths, so the built app works from any folder of the site
-// (GitHub Pages serves it from /Gaaner-Sathi/).
+// (GitHub Pages serves it from /Torongini/).
 export default defineConfig({
   base: './',
   plugins: [logo()],
